@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const API_URL = 'http://34.93.59.2:5000/api';
+const API_URL = "https://api.rigal.in/api";
 
 const api = axios.create({
   baseURL: API_URL,

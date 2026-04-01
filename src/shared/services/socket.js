@@ -6,7 +6,7 @@ class SocketService {
     this.connected = false;
 
     // ✅ Hardcoded VM backend URL
-    this.url = "http://34.93.59.2:5000";
+    this.url = "https://api.rigal.in";
   }
 
   connect(token) {
